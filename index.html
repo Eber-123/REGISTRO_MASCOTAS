@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VETRIX · Registro Veterinario Inteligente</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐾</text></svg>">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Sora:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+<header class="site-header">
+  <a href="#inicio" class="brand">
+    <svg class="brand-mark" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+      <defs>
+        <linearGradient id="logoGrad" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#00f6ff"/>
+          <stop offset="1" stop-color="#ff2bd6"/>
+        </linearGradient>
+      </defs>
+      <polygon points="32,3 58,17 58,47 32,61 6,47 6,17" fill="none" stroke="url(#logoGrad)" stroke-width="2.5"/>
+      <ellipse cx="32" cy="38" rx="11" ry="9" fill="url(#logoGrad)"/>
+      <ellipse cx="18" cy="24" rx="5" ry="6" fill="url(#logoGrad)"/>
+      <ellipse cx="46" cy="24" rx="5" ry="6" fill="url(#logoGrad)"/>
+      <ellipse cx="24" cy="16" rx="4.5" ry="5.5" fill="url(#logoGrad)"/>
+      <ellipse cx="40" cy="16" rx="4.5" ry="5.5" fill="url(#logoGrad)"/>
+    </svg>
+    <span class="brand-name">VETRIX</span>
+  </a>
+  <nav class="site-nav">
+    <a href="#servicios">Sistema</a>
+    <a href="#registro">Registrar</a>
+    <a href="#listado">Mascotas registradas</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section id="inicio" class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">Sistema de registro veterinario</p>
+      <h1>Cada mascota deja una huella digital.</h1>
+      <p class="hero-sub">
+        Registra datos clínicos, controla especies y razas, y consulta el historial
+        completo desde una red conectada a Supabase en tiempo real.
+      </p>
+      <div class="hero-actions">
+        <a href="#registro" class="btn btn-primary">Registrar mascota</a>
+        <a href="#listado" class="btn btn-ghost">Ver mascotas registradas</a>
+      </div>
+      <p class="hero-live">
+        <span class="dot-pulse" aria-hidden="true"></span>
+        <span id="hero-count">--</span> mascotas activas en la red
+      </p>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <svg viewBox="0 0 360 360" class="scan-frame">
+        <defs>
+          <linearGradient id="frameGrad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#00f6ff"/>
+            <stop offset="1" stop-color="#7c3aff"/>
+          </linearGradient>
+          <clipPath id="hexClip">
+            <polygon points="180,18 320,98 320,262 180,342 40,262 40,98"/>
+          </clipPath>
+        </defs>
+        <polygon points="180,18 320,98 320,262 180,342 40,262 40,98" class="hex-outline"/>
+
+        <g clip-path="url(#hexClip)">
+          <!-- dog silhouette -->
+          <g class="pet-line">
+            <circle cx="140" cy="170" r="46"/>
+            <polygon points="104,140 96,96 130,128"/>
+            <polygon points="176,140 184,96 150,128"/>
+            <rect x="118" y="196" width="44" height="24" rx="10"/>
+          </g>
+          <!-- cat silhouette -->
+          <g class="pet-line pet-line-alt">
+            <circle cx="222" cy="190" r="40"/>
+            <polygon points="194,166 186,128 214,154"/>
+            <polygon points="250,166 258,128 230,154"/>
+          </g>
+          <rect class="scan-line" x="40" y="40" width="280" height="6"/>
+        </g>
+        <polygon points="180,18 320,98 320,262 180,342 40,262 40,98" class="hex-outline hex-outline-soft"/>
+      </svg>
+
+      <span class="chip chip-1">ESPECIE: CANINO</span>
+      <span class="chip chip-2">ID #00231</span>
+      <span class="chip chip-3">ESTADO: ACTIVO</span>
+    </div>
+  </section>
+
+  <!-- ============ SERVICIOS / ANUNCIOS ============ -->
+  <section id="servicios" class="services">
+    <p class="eyebrow eyebrow-center">Por qué esta red</p>
+    <h2 class="section-title center">Un registro vivo, no un formulario más.</h2>
+
+    <div class="services-grid">
+      <article class="service-card">
+        <span class="service-icon" aria-hidden="true">⌁</span>
+        <h3>Catálogos sincronizados</h3>
+        <p>Especie, raza, tipo de atención y condición médica se cargan directo desde Supabase. Cambia un catálogo y el formulario se actualiza solo.</p>
+      </article>
+      <article class="service-card">
+        <span class="service-icon" aria-hidden="true">⌖</span>
+        <h3>Filtrado por especie</h3>
+        <p>El listado se filtra al instante por especie, sin recargar la página ni tocar el código.</p>
+      </article>
+      <article class="service-card">
+        <span class="service-icon" aria-hidden="true">✓</span>
+        <h3>Confirmación clara</h3>
+        <p>Cada registro muestra si se guardó con éxito o si algo falló, junto con el motivo.</p>
+      </article>
+      <article class="service-card">
+        <span class="service-icon" aria-hidden="true">◷</span>
+        <h3>Historial con fecha</h3>
+        <p>Cada mascota guarda la fecha exacta de su registro, ordenado del más reciente al más antiguo.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ FORMULARIO ============ -->
+  <section id="registro" class="form-section">
+    <p class="eyebrow">Nuevo registro</p>
+    <h2 class="section-title">Registrar mascota</h2>
+    <p class="section-sub">Completa los datos clínicos y los datos del dueño. Todos los campos son obligatorios.</p>
+
+    <form id="form-mascota" novalidate>
+      <fieldset>
+        <legend>Datos de la mascota</legend>
+
+        <div class="field">
+          <label for="nombre_mascota">Nombre de la mascota</label>
+          <input type="text" id="nombre_mascota" name="nombre_mascota" required maxlength="60" placeholder="Ej: Firulais">
+        </div>
+
+        <div class="field">
+          <label for="edad">Edad (años)</label>
+          <input type="number" id="edad" name="edad" required min="0" max="40" step="0.1" placeholder="Ej: 2.5">
+        </div>
+
+        <div class="field">
+          <label for="peso">Peso (kg)</label>
+          <input type="number" id="peso" name="peso" required min="0" max="120" step="0.01" placeholder="Ej: 8.40">
+        </div>
+
+        <div class="field">
+          <label for="especie">Especie</label>
+          <select id="especie" name="especie" required>
+            <option value="" disabled selected>Cargando especies…</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="raza">Raza</label>
+          <select id="raza" name="raza" required>
+            <option value="" disabled selected>Cargando razas…</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="tipo_atencion">Tipo de atención</label>
+          <select id="tipo_atencion" name="tipo_atencion" required>
+            <option value="" disabled selected>Cargando tipos de atención…</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="condicion_medica">Condición médica</label>
+          <select id="condicion_medica" name="condicion_medica" required>
+            <option value="" disabled selected>Cargando condiciones médicas…</option>
+          </select>
+        </div>
+
+        <div class="field field-wide">
+          <label for="observaciones">Observaciones</label>
+          <textarea id="observaciones" name="observaciones" rows="3" maxlength="280" placeholder="Detalles adicionales de la atención…"></textarea>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Datos del dueño</legend>
+
+        <div class="field">
+          <label for="nombre_dueno">Nombre</label>
+          <input type="text" id="nombre_dueno" name="nombre_dueno" required maxlength="60" placeholder="Ej: María">
+        </div>
+
+        <div class="field">
+          <label for="apellido_dueno">Apellido</label>
+          <input type="text" id="apellido_dueno" name="apellido_dueno" required maxlength="60" placeholder="Ej: Gómez">
+        </div>
+
+        <div class="field">
+          <label for="dni_dueno">DNI</label>
+          <input type="text" id="dni_dueno" name="dni_dueno" required pattern="\d{8}" inputmode="numeric" maxlength="8" placeholder="8 dígitos">
+        </div>
+
+        <div class="field">
+          <label for="celular">Celular</label>
+          <input type="text" id="celular" name="celular" required pattern="\d{9}" inputmode="numeric" maxlength="9" placeholder="9 dígitos">
+        </div>
+
+        <div class="field field-wide">
+          <label for="correo">Correo</label>
+          <input type="email" id="correo" name="correo" required maxlength="120" placeholder="correo@ejemplo.com">
+        </div>
+      </fieldset>
+
+      <div class="form-footer">
+        <div id="form-message" class="form-message" role="status" aria-live="polite"></div>
+        <button type="submit" class="btn btn-primary" id="btn-submit">Registrar mascota</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- ============ LISTADO ============ -->
+  <section id="listado" class="listado-section">
+    <p class="eyebrow">Base de datos en vivo</p>
+    <h2 class="section-title">Mascotas registradas</h2>
+    <p class="section-sub">Consulta en tiempo real lo que está guardado en Supabase.</p>
+
+    <div class="listado-toolbar">
+      <label for="filtro-especie">Filtrar por especie</label>
+      <select id="filtro-especie">
+        <option value="">Todas las especies</option>
+      </select>
+    </div>
+
+    <div class="table-wrapper">
+      <table id="tabla-mascotas">
+        <thead>
+          <tr>
+            <th>Mascota</th>
+            <th>Edad</th>
+            <th>Peso</th>
+            <th>Dueño</th>
+            <th>DNI</th>
+            <th>Celular</th>
+            <th>Especie</th>
+            <th>Raza</th>
+            <th>Atención</th>
+            <th>Condición</th>
+          </tr>
+        </thead>
+        <tbody id="tabla-body"></tbody>
+      </table>
+      <p id="listado-estado" class="listado-estado">Cargando registros…</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>VETRIX — proyecto académico construido con HTML, CSS, JavaScript y Supabase.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
+</body>
+</html>

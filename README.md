@@ -1,169 +1,157 @@
-# NOMBRE DEL PROYECTO: FISHMON 360
-
-## EQUIPO N° IV — Proyecto Integrador 2026-2
-
+<!-- BADGES DE CABECERA - COLORES INTENSOS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Grupo-4-red" alt="Grupo 4">
-  <img src="https://img.shields.io/badge/Universidad-UPCH-blue" alt="UPCH">
-  <img src="https://img.shields.io/badge/Curso-Proyecto_Integrador-light_blue" alt="Curso">
-  <img src="https://img.shields.io/badge/Status-En_Desarrollo-orange" alt="Estado">
+  <img src="https://img.shields.io/badge/Grupo-4-red?style=for-the-badge&logo=github">
+  <img src="https://img.shields.io/badge/Universidad-UPCH-blue?style=for-the-badge&logo=google-scholar">
+  <img src="https://img.shields.io/badge/Curso-Proyecto_Integrador-00BFFF?style=for-the-badge&logo=academia">
+  <img src="https://img.shields.io/badge/Status-En_Desarrollo-FF8C00?style=for-the-badge&logo=statuspage">
+  <img src="https://img.shields.io/badge/Version-1.0.0-8A2BE2?style=for-the-badge">
 </p>
 
-### Carrera de Ingeniería Industrial e Informática
+---
+
+# 🐟 NOMBRE DEL PROYECTO: FISHMON 365
+
+## ⚡ EQUIPO N° IV - Proyecto Integrador 2026-2
+
+**Carrera de Ingeniería Industrial / Informática**  
 **Universidad Peruana Cayetano Heredia**
 
-<img src="/Imagenes/Integrantes/banner.png" width="1000"/>
+---
+
+## ♻️ ¿Quiénes somos?
+
+Somos participantes del curso Proyecto Integrador 2026-2, integrados por estudiantes de Ingeniería Industrial e Informática de la Universidad Peruana Cayetano Heredia. Nuestra misión es utilizar la metodología de diseño para desarrollar soluciones creativas y técnicamente fundamentadas que aporten valor social, tecnológico y ambiental.
 
 ---
 
-## 👥 ¿Quiénes somos?
-Somos estudiantes de Ingeniería Industrial e Informática de la Universidad Peruana Cayetano Heredia, organizados en el **Equipo N° IV** del curso Proyecto Integrador 2026-2. Aplicamos metodologías de diseño para crear soluciones tecnológicas accesibles que aporten valor social, económico y ambiental.
+## ♻️ Justificación Técnica y Fundamento Biológico
+
+Para validar técnicamente el desarrollo de FISHMON 365, nos basamos en la normativa e investigación oficial del Fondo Nacional de Desarrollo Pesquero (FONDEPES - PRODUCE, Perú):
+
+### 1. Especie Cultivada y Taxonomía
+
+- **Especie de crianza:** Trucha Arco Iris.
+- **Nombre científico oficial:** *Oncorhynchus mykiss* (denominada anteriormente *Salmo gairdneri irideus*).
+- **Ambiente de cultivo:** Agua dulce continental (recursos hídricos lóticos como ríos, arroyos y manantiales, y lénticos como lagunas).
+
+### 2. Sistemas de Acuicultura en el Perú y Diagnóstico de Mortalidad
+
+| Criterio Técnico | Sistema Convencional (Estanquería) | Sistema No Convencional (Jaulas Flotantes) |
+|------------------|------------------------------------|---------------------------------------------|
+| **Infraestructura principal** | Estanques de concreto, mampostería de piedra y tierra. | Jaulas flotantes en lagos y lagunas. |
+| **Distribución Regional** | Mayor prevalencia en la Región Junín. | Predominante en la Región Puno (concentra el 98% de esta modalidad). |
+| **Aporte a la Producción Nacional (2012)** | Junín: 3,412.53 TM/Año (13.78%). | Puno: 18,471.02 TM/Año (74.59%). |
+| **Variabilidad del Medio** | Altamente vulnerable a fluctuaciones de caudal, temperatura y arrastre de sólidos por lluvias. | Vulnerable a eventos de anoxia global en la columna de agua y ecorregiones lénticas. |
+
+### 3. Causa Principal de Mortalidad: Asfixia e Hipoxia por Deficiencia de Oxígeno Disuelto (O₂)
+
+La mayor tasa de mortandad o pérdida de rendimiento biológico-económico en los cultivos de trucha se debe a la pérdida del equilibrio entre el Hospedador, el Patógeno y el Ambiente (H + P + A = E).
+
+Específicamente, el factor crítico es la asfixia e hipoxia por baja concentración de oxígeno disuelto (O₂). De acuerdo con FONDEPES:
+
+> *"Como la crianza se realiza a grandes densidades es recomendable que la cantidad de oxígeno no sea menor a 5.5 mg/l (60% de saturación de oxígeno) en los momentos de máximo consumo en el cultivo, ya que de lo contrario los peces van a presentar signos de asfixia".*
+>
+> *"Pueden presentarse peces con hipoxia, aunque haya suficiente oxígeno en el medio de cultivo por la presencia de nitritos".*
 
 ---
 
-## 🎯 ¿En qué va a consistir el proyecto?
+## ♻️ ¿En qué va a consistir el proyecto?
 
-**FISHMON 360** es un **dispositivo portátil y autónomo** diseñado para **monitorear en tiempo real la calidad del agua** en sistemas de cultivo de trucha (estanques, canales y sistemas de recirculación). Funciona mediante una sección sumergible con sensores y una sección flotante con electrónica, que mide los parámetros clave, los muestra en pantalla y los transmite a una plataforma IoT.
+**FISHMON 365** es un dispositivo portátil y autónomo diseñado para monitorear en tiempo real la calidad del agua dulce en sistemas de cultivo de trucha arco iris (*Oncorhynchus mykiss*). Funciona mediante una sección sumergible equipada con sensores y una sección flotante con electrónica blindada, la cual procesa los parámetros clave, los muestra en una pantalla integrada y los transmite a una plataforma IoT.
 
-Su propósito es **detectar a tiempo condiciones desfavorables** antes de que afecten a los peces, permitiendo actuar con rapidez, reducir pérdidas y mejorar la rentabilidad de los criadores.
-
----
-
-## ❗ ¿Qué problemáticas soluciona?
-
-| Problema actual | Solución que aporta FISHMON 360 |
-|---|---|
-| Equipos comerciales muy costosos, inaccesibles para pequeños productores | Diseño de bajo costo, con materiales disponibles localmente |
-| Mediciones lentas o en laboratorio → demora en detectar riesgos | Lectura **inmediata en campo**, con diagnóstico automático |
-| Sin acceso a internet en zonas rurales | Funciona sin conexión; guarda datos internos y los sincroniza cuando sea posible |
-| Desconocimiento de cuándo el agua deja de ser apta | **Alertas visuales y sonoras** cuando los valores salen de los rangos seguros |
-| Falta de registro histórico para tomar decisiones | Almacena y organiza los datos para seguimiento y análisis |
-| Equipos genéricos, no adaptados a truchicultura peruana | Ajustado a los **estándares oficiales de PRODUCE** para cultivo de trucha |
+Su propósito central es mitigar la mortandad por asfixia y estrés térmico/químico, alertando en tiempo real al productor cuando el oxígeno disuelto o la temperatura salgan de los rangos críticos oficiales.
 
 ---
 
-## 📐 ¿Qué componentes va a tener?
+## ♻️ Contexto de Aplicación y Validación de Campo: Santa Eulalia
 
-### 🔹 Parte física
-- **Sonda sumergible:** sensores protegidos que entran en contacto con el agua
-- **Cuerpo flotante:** electrónica, pantalla y batería, fuera del agua
-- **Carcasa sellada:** resistente al agua y salpicaduras (protección IP65)
-- **Sistema de anclaje:** para fijarlo en el estanque cuando corresponda
-- **Fuente de energía:** batería recargable + opción de alimentación externa
-- **Pantalla:** visualización inmediata de resultados en campo
-- **Indicadores:** luces y sonido para alertas
+Para validar el prototipo en condiciones reales de campo de la sierra de Lima, el dispositivo se probará en las piscigranjas de agua dulce del distrito de Santa Eulalia (Provincia de Huarochirí, Lima):
 
-### 🔹 Sensores y mediciones
-| Parámetro | Rango de medición | Función |
-|---|---|---|
-| **pH** | 0–14 (±0.1) | Mide acidez o alcalinidad |
-| **Turbidez** | 0–1000 NTU | Indica claridad y presencia de partículas |
-| **Conductividad** | 0–2000 µS/cm | Detecta sales disueltas |
-| **Temperatura** | 0–40 °C | Influye en el oxígeno y metabolismo |
-| **Oxígeno disuelto** | 0–30 mg/L (±0.1) | Esencial para la vida de la trucha |
-
-### 🔹 Sistema y software
-- **Microcontrolador:** gestiona lecturas, tiempos y procesamiento
-- **Código abierto:** fácil de auditar, mejorar y adaptar
-- **Comparación automática:** contrasta resultados con rangos oficiales
-- **Alertas:** avisa si algún parámetro está fuera de límites
-- **Almacenamiento:** guarda historial en memoria extraíble
-- **Conectividad:** envía datos a plataforma web/IoT cuando hay internet
+- **Ubicación de prueba:** Valle del río Santa Eulalia (Afluente del río Rímac).
+- **Altitud de evaluación:** Entre 1,036 m.s.n.m. y 1,400 m.s.n.m. (zona de cuenca media).
+- **Características hídricas:** Aguas continentales dulceacuícolas lóticas (río y arroyos de deshielo/manantial).
+- **Impacto ambiental local:** Permite monitorear la variación de temperatura y oxígeno disuelto en temporadas de estiaje vs. avenidas (lluvias), previniendo el estrés branquial y mortandades masivas.
 
 ---
 
-## ✨ Características principales
+## ♻️ ¿Qué problemáticas soluciona?
 
-- 📐 **Compacto:** 22 cm × 8 cm × 3 cm — cabe en la mano
-- ⚖️ **Ligero:** menos de 1 kg — fácil de llevar a zonas rurales
-- 🔋 **Autónomo:** funciona sin conexión eléctrica
-- 💧 **Protegido:** IP65 — resiste agua, lluvia y polvo
-- 📊 **Pantalla local:** resultados en el momento, sin esperas
-- ☁️ **IoT / Nube:** seguimiento remoto cuando hay conexión
-- 🚨 **Alertas en tiempo real:** avisa antes de que sea tarde
-- 🔧 **Modular:** sensores, batería y pantalla reemplazables
-- 🧪 **Calibrable:** ajustable con soluciones patrón
-- 💰 **Económico:** mucho más accesible que equipos comerciales
-- 📖 **Código abierto:** todo el diseño público y libre de uso
+| Problema Actual en la Truchicultura | Solución Técnica que Aporta FISHMON 365 | Sustento Oficial (FONDEPES) |
+|--------------------------------------|------------------------------------------|-----------------------------|
+| Altas mortandades por asfixia silenciosa (O₂ < 5.5 mg/L) | Monitoreo continuo de Oxígeno Disuelto con alertas sonoras/visuales inmediatas. | *"A menores niveles de O₂ (0 - 3.0 mg/L), la trucha muere; entre 3.1 - 4.5 mg/L sufre grave estrés".* |
+| Elevados costos de equipos comerciales de laboratorio | Diseño portátil de bajo costo con componentes e integración local | Permite acceso a tecnología a productores de subsistencia y menor escala (99.44% del mercado). |
+| Mediciones manuales extemporáneas que no previenen crisis | Lectura inmediata en campo con diagnóstico automático en pantalla LCD | Permite ajustar inmediatamente la tasa de recambio de agua por hora (R/A/H). |
+| Falta de conectividad en zonas altoandinas/rurales | Funcionamiento en modo offline con almacenamiento SD y sincronización posterior IoT | Asegura el registro histórico sin depender de cobertura celular continua. |
+| Falta de estandarización técnica del criador | Configuración de umbrales bajo la NTP y manuales de PRODUCE/FONDEPES | Ajustado a los rangos óptimos del agua para *Oncorhynchus mykiss*. |
 
 ---
 
-## 💡 ¿Por qué debería interesar o invertir en este proyecto?
+## ♻️ Alineación con Objetivos de Desarrollo Sostenible (ODS)
 
-> FISHMON 360 no es solo un equipo de medición: es una **herramienta de prevención y decisión**.
+Nos comprometemos con la agenda global incorporando metas específicas de capacidad tecnológica e investigación:
 
-✅ **Reduce pérdidas económicas:** detecta riesgos antes de que se conviertan en mortandad de peces → ahorra dinero
-✅ **Bajo costo:** diseñado para costar una fracción de lo que cuestan equipos importados
-✅ **Ahorra tiempo:** no hay que enviar muestras a laboratorio; se sabe el resultado en minutos
-✅ **Genera confianza:** mediciones calibradas y respaldadas por normativa oficial peruana
-✅ **Datos organizados:** permite ver tendencias y planificar mejor el cultivo
-✅ **Escalable:** empieza en truchicultura y puede extenderse a otros cultivos
-✅ **Impacto social:** mejora la producción de familias rurales y comunidades
-✅ **Transferencia tecnológica:** al ser de código abierto, más personas pueden mejorarlo y usarlo
-✅ **Inversión accesible:** materiales ≤ S/ 2 500; diseño S/ 7 500 → equipo funcional y económico
+### ♻️ ODS 9: Industria, Innovación e Infraestructura
 
----
+**Meta 9.5:** Aumentar la investigación científica y mejorar la capacidad tecnológica de los sectores industriales de todos los países, en particular los países en desarrollo, entre otras cosas fomentando la innovación e incrementando considerablemente el número de personas que trabajan en investigación y desarrollo...
 
-## 🌍 Alineación con Objetivos de Desarrollo Sostenible (ODS)
+### ♻️ ODS 12: Producción y Consumo Responsables
 
-El proyecto contribuye directamente con tres metas de la ONU:
+**Meta 12.a:** Ayudar a los países en desarrollo a fortalecer su capacidad científica y tecnológica para avanzar hacia modalidades de consumo y producción más sostenibles.
 
-| Meta ODS | Compromiso |
-|---|---|
-| **12.a** | Fortalecer capacidad científica y tecnológica para producción sostenible |
-| **14.7** | Aumentar beneficios económicos de comunidades mediante gestión sostenible de recursos marinos y acuícolas |
-| **14.a** | Aumentar conocimientos científicos, desarrollar capacidad de investigación y transferir tecnología para mejorar la salud de los ecosistemas acuáticos |
+### ♻️ ODS 14: Vida Submarina y Recursos Hídricos
+
+**Meta 14.7:** Aumentar los beneficios económicos que los pequeños Estados insulares en desarrollo y los países menos adelantados obtienen del uso sostenible de los recursos marinos y dulceacuícolas, en particular mediante la gestión sostenible de la acuicultura.
+
+**Meta 14.a:** Aumentar los conocimientos científicos, desarrollar la capacidad de investigación y transferir tecnología... para mejorar la salud de los ecosistemas acuáticos.
 
 ---
 
-## 📋 Requisitos y normativas que cumple
+## ♻️ Matriz de Parámetros Técnicos de Medición (Agua Dulce)
 
-- ✅ Estándares de Calidad Ambiental — **PRODUCE** (truchicultura)
-- ✅ Protección — **IP65** (polvo y agua)
-- ✅ Materiales inocuos — **D.S. N° 007-98-SA, Art. 37 DIGESA**
-- ✅ Acabados — **ISO 25178**
-- ✅ Compatibilidad electromagnética — **FCC Part-15** (objetivo)
+Basado estrictamente en las especificaciones del Manual de Cultivo de Trucha - FONDEPES:
 
----
-
-## 📌 Resumen final
-
-> FISHMON 360 es un dispositivo portátil, económico y de código abierto que monitorea la calidad del agua en criaderos de trucha. Mide pH, turbidez, conductividad, temperatura y oxígeno disuelto; muestra los resultados en pantalla y avisa con alertas cuando el agua deja de estar en condiciones seguras. Funciona sin internet, guarda el historial y puede sincronizarse a una plataforma web. Está ajustado a la normativa peruana y cuesta una fracción de los equipos comerciales, permitiendo que pequeños productores protejan su inversión, reduzcan pérdidas y mejoren su producción. Contribuye con los ODS 12.a, 14.7 y 14.a, aportando tecnología accesible para el desarrollo sostenible de comunidades rurales.
+| Parámetro Fisicoquímico | Rango Crítico / Letal | Rango Óptimo de Cultivo | Impacto Biológico en la Trucha Arco Iris |
+|--------------------------|------------------------|--------------------------|-------------------------------------------|
+| **Oxígeno Disuelto (O₂)** | < 3.0 mg/L (Muerte)<br>3.1 - 4.5 mg/L (Estrés grave) | 6.0 - 8.5 mg/L (Mínimo 5.5 mg/L) | La deficiencia causa asfixia, reducción del consumo de alimento y suspensión del crecimiento. |
+| **Temperatura (T°C)** | < 3°C o > 20°C (Muerte / Riesgo severo) | 11 - 16°C (Engorde óptimo: 15 - 16°C)<br>(Incubación: 8 - 10°C) | Condiciona el metabolismo, apetito, velocidad de crecimiento y solubilidad del oxígeno disuelto. |
+| **Potencial de Hidrógeno (pH)** | < 6.0 o > 9.0 (Incompatible con la vida) | 7.0 - 8.0 (Ligeramente alcalino) | Niveles < 6.5 producen hemorragias branquiales y mortandades masivas. |
+| **Turbidez / Sólidos** | Elevados sólidos en suspensión | Agua cristalina / Filtrada | Los sólidos en suspensión dañan las branquias y sofocan a los alevinos. |
+| **Dióxido de Carbono (CO₂)** | > 2.0 ppm | < 2.0 ppm | Concentraciones altas merman el O₂ disuelto y alteran el pH sanguíneo del pez. |
 
 ---
 
 ## 📷 Fotografía del equipo
 
-<img src="/Imagenes/Integrantes/5.jpeg" width="1200"/>
+### 👫 Integrantes
+
+| Foto | Nombre | Rol | Intereses |
+|------|--------|-----|-----------|
+| 📷 | **Karita John Kenneth** | Líder / Diseñador | Diseño de prototipos, hardware |
+| 📷 | **Cabrera Cermeno Ruben Andre** | Desarrollo de sistemas | Tecnología e implementación de programas |
+| 📷 | **Ccatamayo Vasquez Willy Simeon** | Programador / Modelador | Programación, simulación |
+| 📷 | **Pauccara Huancara Eber** | Encargado de Documentación | Producción de documentos científicos y técnicos |
+| 📷 | **Quispitongo Quispe Verenisse Mary** | Responsable de investigación | Gestión ambiental, desarrollo comunitario |
 
 ---
 
-## 👫 Integrantes del equipo
+## 📷 Fotografía esperada del producto
 
-| Foto | Nombre | Rol | Área de trabajo |
-|---|---|---|---|
-| <img src="/Imagenes/Integrantes/3.jpg" width="90"/> | **Karita John Kenneth** | Líder / Diseñador | Prototipos, hardware, diseño mecánico |
-| <img src="/Imagenes/Integrantes/6.jpeg" width="90"/> | **Cabrera Cermeno Ruben Andre** | Desarrollo de sistemas | Programación y control del equipo |
-| <img src="/Imagenes/Integrantes/2.jpeg" width="90"/> | **Ccatamayo Vasquez Willy Simeon** | Programador / Modelador | Código, simulaciones y procesamiento |
-| <img src="/Imagenes/Integrantes/4.jpeg" width="90"/> | **Pauccara Huancara Eber** | Encargado de Documentación | Manuales, informes técnicos y normativas |
-| <img src="/Imagenes/Integrantes/1.jpg" width="90"/> | **Quispitongo Quispe Verenisse Mary** | Responsable de investigación | Estudio de campo, normativa y impacto |
+*(Espacio reservado para la imagen del producto final)*
 
 ---
 
-## 📷 Imagen de referencia del producto
-
-<img src="/Imagenes/Integrantes/referencia.jpeg" width="600"/>
-
 ---
 
-## 📊 Estado del proyecto
+<p align="center">
+  <strong>🐟 FISHMON 365 — Monitoreo inteligente para una acuicultura sostenible</strong>
+</p>
 
-| Dato | Información |
-|---|---|
-| 🚧 Estado | En desarrollo |
-| 📅 Inicio | 20 de agosto de 2026 |
-| 🎯 Finalización | 4 de diciembre de 2026 |
-| ⏱️ Horas totales | 150 horas |
-| 💰 Costo estimado de materiales | ≤ S/ 2 500 |
-| 🏫 Institución | Universidad Peruana Cayetano Heredia |
-| 📚 Curso | Proyecto Integrador 2026-2 |
+<p align="center">
+  <img src="https://img.shields.io/badge/Hecho_con-❤️-red?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Open_Source-Yes-brightgreen?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Licencia-MIT-blue?style=for-the-badge">
+</p>
+
+<p align="center">
+  <sub>© 2026 - Universidad Peruana Cayetano Heredia</sub>
+</p>
